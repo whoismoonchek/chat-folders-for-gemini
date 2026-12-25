@@ -1,0 +1,143 @@
+{
+  "extName": {
+    "message": "Chat Folders for Gemini"
+  },
+  "extDescription": {
+    "message": "Sorts your Gemini chats into folders in the sidebar. Nothing leaves your browser."
+  },
+  "folders": {
+    "message": "Folders"
+  },
+  "untitled": {
+    "message": "Untitled"
+  },
+  "folder": {
+    "message": "Folder"
+  },
+  "saveFailed": {
+    "message": "Couldn't save your folders. Save a copy to a file and reload the page."
+  },
+  "newFolder": {
+    "message": "New folder"
+  },
+  "foldersMenu": {
+    "message": "Folders menu"
+  },
+  "closePanel": {
+    "message": "Close panel"
+  },
+  "noFolders": {
+    "message": "No folders yet. Press + to make one, then drag a chat into it."
+  },
+  "noList": {
+    "message": "Can't find the chat list on this page. Open the Gemini sidebar. If that doesn't help, choose ⋮ → “Copy diagnostics”."
+  },
+  "addChats": {
+    "message": "Add chats"
+  },
+  "folderMenu": {
+    "message": "Folder menu"
+  },
+  "emptyFolder": {
+    "message": "Empty. Drag a chat here from the list."
+  },
+  "removeChat": {
+    "message": "Remove from folder (the chat itself stays)"
+  },
+  "folderName": {
+    "message": "Folder name"
+  },
+  "chatRemoved": {
+    "message": "Chat removed from the folder"
+  },
+  "folderDeleted": {
+    "message": "Folder “$1” deleted. Its chats are still in Gemini"
+  },
+  "moved": {
+    "message": "Chats moved: $1 → $2"
+  },
+  "noPrefixes": {
+    "message": "No chats share a beginning like “App: …”"
+  },
+  "groupByPrefix": {
+    "message": "Sort by name beginning (“App: …”)"
+  },
+  "hideFiled": {
+    "message": "Hide sorted chats from the main list"
+  },
+  "exportFile": {
+    "message": "Save a copy to a file"
+  },
+  "importFile": {
+    "message": "Load from a file"
+  },
+  "copyDiagnostics": {
+    "message": "Copy diagnostics"
+  },
+  "addOpenChat": {
+    "message": "Add the open chat"
+  },
+  "rename": {
+    "message": "Rename"
+  },
+  "moveUp": {
+    "message": "Move up"
+  },
+  "moveDown": {
+    "message": "Move down"
+  },
+  "folderColor": {
+    "message": "Folder colour"
+  },
+  "colorN": {
+    "message": "Colour $1"
+  },
+  "deleteFolder": {
+    "message": "Delete folder"
+  },
+  "nothingFound": {
+    "message": "Nothing found among the loaded chats."
+  },
+  "add": {
+    "message": "Add"
+  },
+  "addN": {
+    "message": "Add: $1"
+  },
+  "loadMore": {
+    "message": "Load more old chats"
+  },
+  "noMore": {
+    "message": "Nothing more loaded"
+  },
+  "loadOlder": {
+    "message": "Load old chats"
+  },
+  "search": {
+    "message": "Search by name"
+  },
+  "addTo": {
+    "message": "Add to “$1”"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "imported": {
+    "message": "Folders loaded: $1"
+  },
+  "badFile": {
+    "message": "This doesn't look like a folders file. Nothing was changed."
+  },
+  "diagCopied": {
+    "message": "Diagnostics copied. They contain no chat names."
+  },
+  "copyFailed": {
+    "message": "The browser didn't allow copying. Try again."
+  },
+  "chatFolders": {
+    "message": "Chat folders"
+  }
+}

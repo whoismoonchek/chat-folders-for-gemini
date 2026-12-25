@@ -1,0 +1,143 @@
+{
+  "extName": {
+    "message": "Папки чатів для Gemini"
+  },
+  "extDescription": {
+    "message": "Розкладає чати Gemini по папках у бічній панелі. Нічого не залишає браузер."
+  },
+  "folders": {
+    "message": "Папки"
+  },
+  "untitled": {
+    "message": "Без назви"
+  },
+  "folder": {
+    "message": "Папка"
+  },
+  "saveFailed": {
+    "message": "Не вдалося зберегти папки. Збережи копію у файл і онови сторінку."
+  },
+  "newFolder": {
+    "message": "Нова папка"
+  },
+  "foldersMenu": {
+    "message": "Меню папок"
+  },
+  "closePanel": {
+    "message": "Закрити панель"
+  },
+  "noFolders": {
+    "message": "Папок поки немає. Натисни +, щоб створити першу, а потім перетягни в неї чат."
+  },
+  "noList": {
+    "message": "Список чатів на сторінці не знайдено. Відкрий бічну панель Gemini. Якщо не допомогло: ⋮ → «Скопіювати діагностику»."
+  },
+  "addChats": {
+    "message": "Додати чати"
+  },
+  "folderMenu": {
+    "message": "Меню папки"
+  },
+  "emptyFolder": {
+    "message": "Порожньо. Перетягни сюди чат зі списку."
+  },
+  "removeChat": {
+    "message": "Прибрати з папки (сам чат залишиться)"
+  },
+  "folderName": {
+    "message": "Назва папки"
+  },
+  "chatRemoved": {
+    "message": "Чат прибрано з папки"
+  },
+  "folderDeleted": {
+    "message": "Папку «$1» видалено, чати залишилися в Gemini"
+  },
+  "moved": {
+    "message": "Розкладено чатів: $1 → $2"
+  },
+  "noPrefixes": {
+    "message": "Не знайшов чатів з однаковим початком на кшталт «App: …»"
+  },
+  "groupByPrefix": {
+    "message": "Розкласти за початком назви («App: …»)"
+  },
+  "hideFiled": {
+    "message": "Ховати розкладені із загального списку"
+  },
+  "exportFile": {
+    "message": "Зберегти копію у файл"
+  },
+  "importFile": {
+    "message": "Завантажити з файлу"
+  },
+  "copyDiagnostics": {
+    "message": "Скопіювати діагностику"
+  },
+  "addOpenChat": {
+    "message": "Додати відкритий чат"
+  },
+  "rename": {
+    "message": "Перейменувати"
+  },
+  "moveUp": {
+    "message": "Підняти вище"
+  },
+  "moveDown": {
+    "message": "Опустити нижче"
+  },
+  "folderColor": {
+    "message": "Колір папки"
+  },
+  "colorN": {
+    "message": "Колір $1"
+  },
+  "deleteFolder": {
+    "message": "Видалити папку"
+  },
+  "nothingFound": {
+    "message": "Нічого не знайдено серед завантажених чатів."
+  },
+  "add": {
+    "message": "Додати"
+  },
+  "addN": {
+    "message": "Додати: $1"
+  },
+  "loadMore": {
+    "message": "Завантажити ще старі"
+  },
+  "noMore": {
+    "message": "Більше не завантажилося"
+  },
+  "loadOlder": {
+    "message": "Завантажити старі чати"
+  },
+  "search": {
+    "message": "Пошук за назвою"
+  },
+  "addTo": {
+    "message": "Додати в «$1»"
+  },
+  "close": {
+    "message": "Закрити"
+  },
+  "undo": {
+    "message": "Повернути"
+  },
+  "imported": {
+    "message": "Завантажено папок: $1"
+  },
+  "badFile": {
+    "message": "Це не схоже на файл з папками. Нічого не змінив."
+  },
+  "diagCopied": {
+    "message": "Діагностику скопійовано. Назв чатів у ній немає."
+  },
+  "copyFailed": {
+    "message": "Браузер не дав скопіювати. Спробуй ще раз."
+  },
+  "chatFolders": {
+    "message": "Папки чатів"
+  }
+}

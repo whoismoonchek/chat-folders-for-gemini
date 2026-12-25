@@ -1,0 +1,143 @@
+{
+  "extName": {
+    "message": "Foldery czatów dla Gemini"
+  },
+  "extDescription": {
+    "message": "Układa czaty Gemini w foldery na pasku bocznym. Nic nie opuszcza przeglądarki."
+  },
+  "folders": {
+    "message": "Foldery"
+  },
+  "untitled": {
+    "message": "Bez nazwy"
+  },
+  "folder": {
+    "message": "Folder"
+  },
+  "saveFailed": {
+    "message": "Nie udało się zapisać folderów. Zapisz kopię do pliku i odśwież stronę."
+  },
+  "newFolder": {
+    "message": "Nowy folder"
+  },
+  "foldersMenu": {
+    "message": "Menu folderów"
+  },
+  "closePanel": {
+    "message": "Zamknij panel"
+  },
+  "noFolders": {
+    "message": "Nie ma jeszcze folderów. Naciśnij +, aby utworzyć pierwszy, a potem przeciągnij do niego czat."
+  },
+  "noList": {
+    "message": "Nie znaleziono listy czatów na stronie. Otwórz pasek boczny Gemini. Jeśli to nie pomoże: ⋮ → „Kopiuj diagnostykę”."
+  },
+  "addChats": {
+    "message": "Dodaj czaty"
+  },
+  "folderMenu": {
+    "message": "Menu folderu"
+  },
+  "emptyFolder": {
+    "message": "Pusto. Przeciągnij tu czat z listy."
+  },
+  "removeChat": {
+    "message": "Usuń z folderu (sam czat zostanie)"
+  },
+  "folderName": {
+    "message": "Nazwa folderu"
+  },
+  "chatRemoved": {
+    "message": "Czat usunięty z folderu"
+  },
+  "folderDeleted": {
+    "message": "Folder „$1” usunięty. Czaty zostały w Gemini"
+  },
+  "moved": {
+    "message": "Przeniesione czaty: $1 → $2"
+  },
+  "noPrefixes": {
+    "message": "Brak czatów o takim samym początku, np. „App: …”"
+  },
+  "groupByPrefix": {
+    "message": "Ułóż według początku nazwy („App: …”)"
+  },
+  "hideFiled": {
+    "message": "Ukryj ułożone czaty na głównej liście"
+  },
+  "exportFile": {
+    "message": "Zapisz kopię do pliku"
+  },
+  "importFile": {
+    "message": "Wczytaj z pliku"
+  },
+  "copyDiagnostics": {
+    "message": "Kopiuj diagnostykę"
+  },
+  "addOpenChat": {
+    "message": "Dodaj otwarty czat"
+  },
+  "rename": {
+    "message": "Zmień nazwę"
+  },
+  "moveUp": {
+    "message": "Przenieś wyżej"
+  },
+  "moveDown": {
+    "message": "Przenieś niżej"
+  },
+  "folderColor": {
+    "message": "Kolor folderu"
+  },
+  "colorN": {
+    "message": "Kolor $1"
+  },
+  "deleteFolder": {
+    "message": "Usuń folder"
+  },
+  "nothingFound": {
+    "message": "Nic nie znaleziono wśród wczytanych czatów."
+  },
+  "add": {
+    "message": "Dodaj"
+  },
+  "addN": {
+    "message": "Dodaj: $1"
+  },
+  "loadMore": {
+    "message": "Wczytaj kolejne starsze"
+  },
+  "noMore": {
+    "message": "Nic więcej nie wczytano"
+  },
+  "loadOlder": {
+    "message": "Wczytaj starsze czaty"
+  },
+  "search": {
+    "message": "Szukaj po nazwie"
+  },
+  "addTo": {
+    "message": "Dodaj do „$1”"
+  },
+  "close": {
+    "message": "Zamknij"
+  },
+  "undo": {
+    "message": "Cofnij"
+  },
+  "imported": {
+    "message": "Wczytane foldery: $1"
+  },
+  "badFile": {
+    "message": "To nie wygląda na plik z folderami. Nic nie zmieniono."
+  },
+  "diagCopied": {
+    "message": "Diagnostyka skopiowana. Nie zawiera nazw czatów."
+  },
+  "copyFailed": {
+    "message": "Przeglądarka nie pozwoliła skopiować. Spróbuj ponownie."
+  },
+  "chatFolders": {
+    "message": "Foldery czatów"
+  }
+}

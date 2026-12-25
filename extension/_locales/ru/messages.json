@@ -1,0 +1,143 @@
+{
+  "extName": {
+    "message": "Папки чатов для Gemini"
+  },
+  "extDescription": {
+    "message": "Раскладывает чаты Gemini по папкам в боковой панели. Ничего не уходит из браузера."
+  },
+  "folders": {
+    "message": "Папки"
+  },
+  "untitled": {
+    "message": "Без названия"
+  },
+  "folder": {
+    "message": "Папка"
+  },
+  "saveFailed": {
+    "message": "Не удалось сохранить папки. Сохрани копию в файл и обнови страницу."
+  },
+  "newFolder": {
+    "message": "Новая папка"
+  },
+  "foldersMenu": {
+    "message": "Меню папок"
+  },
+  "closePanel": {
+    "message": "Закрыть панель"
+  },
+  "noFolders": {
+    "message": "Папок пока нет. Нажми +, чтобы создать первую, а потом перетащи в неё чат."
+  },
+  "noList": {
+    "message": "Список чатов на странице не найден. Открой боковую панель Gemini. Если не помогло: ⋮ → «Скопировать диагностику»."
+  },
+  "addChats": {
+    "message": "Добавить чаты"
+  },
+  "folderMenu": {
+    "message": "Меню папки"
+  },
+  "emptyFolder": {
+    "message": "Пусто. Перетащи сюда чат из списка."
+  },
+  "removeChat": {
+    "message": "Убрать из папки (сам чат останется)"
+  },
+  "folderName": {
+    "message": "Название папки"
+  },
+  "chatRemoved": {
+    "message": "Чат убран из папки"
+  },
+  "folderDeleted": {
+    "message": "Папка «$1» удалена, чаты остались в Gemini"
+  },
+  "moved": {
+    "message": "Разложено чатов: $1 → $2"
+  },
+  "noPrefixes": {
+    "message": "Не нашёл чатов с одинаковым началом вроде «App: …»"
+  },
+  "groupByPrefix": {
+    "message": "Разложить по началу названия («App: …»)"
+  },
+  "hideFiled": {
+    "message": "Скрывать разложенные из общего списка"
+  },
+  "exportFile": {
+    "message": "Сохранить копию в файл"
+  },
+  "importFile": {
+    "message": "Загрузить из файла"
+  },
+  "copyDiagnostics": {
+    "message": "Скопировать диагностику"
+  },
+  "addOpenChat": {
+    "message": "Добавить открытый чат"
+  },
+  "rename": {
+    "message": "Переименовать"
+  },
+  "moveUp": {
+    "message": "Поднять выше"
+  },
+  "moveDown": {
+    "message": "Опустить ниже"
+  },
+  "folderColor": {
+    "message": "Цвет папки"
+  },
+  "colorN": {
+    "message": "Цвет $1"
+  },
+  "deleteFolder": {
+    "message": "Удалить папку"
+  },
+  "nothingFound": {
+    "message": "Ничего не найдено среди загруженных чатов."
+  },
+  "add": {
+    "message": "Добавить"
+  },
+  "addN": {
+    "message": "Добавить: $1"
+  },
+  "loadMore": {
+    "message": "Загрузить ещё старые"
+  },
+  "noMore": {
+    "message": "Больше не загрузилось"
+  },
+  "loadOlder": {
+    "message": "Загрузить старые чаты"
+  },
+  "search": {
+    "message": "Поиск по названию"
+  },
+  "addTo": {
+    "message": "Добавить в «$1»"
+  },
+  "close": {
+    "message": "Закрыть"
+  },
+  "undo": {
+    "message": "Вернуть"
+  },
+  "imported": {
+    "message": "Загружено папок: $1"
+  },
+  "badFile": {
+    "message": "Это не похоже на файл с папками. Ничего не изменил."
+  },
+  "diagCopied": {
+    "message": "Диагностика скопирована. Названий чатов в ней нет."
+  },
+  "copyFailed": {
+    "message": "Браузер не дал скопировать. Попробуй ещё раз."
+  },
+  "chatFolders": {
+    "message": "Папки чатов"
+  }
+}
