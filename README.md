@@ -14,16 +14,14 @@ English | [Русский](README.ru.md)
 - **Backup.** Save your folders to a file and load them on another computer.
 - **Four languages.** English, Polish, Ukrainian and Russian, chosen by your browser's language.
 
-## Try it
+## Install
 
-You need Firefox 142 or newer.
+1. Open [Chat Folders for Gemini on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/chat-folders-for-gemini/) and press **Add to Firefox**.
+2. Reload Gemini. The **Folders** section appears above your chats.
 
-1. Press **Code → Download ZIP** on this page and unpack it.
-2. Open `about:debugging#/runtime/this-firefox` in Firefox.
-3. Press **Load Temporary Add-on** and pick `manifest.json` in the `extension` folder.
-4. Reload Gemini.
+You need Firefox 142 or newer on a computer. Updates arrive by themselves.
 
-A temporary add-on disappears when Firefox restarts. To keep it, install a version signed by Mozilla: look for an `.xpi` file in this project's **Releases**.
+To test your own changes to the code, open `about:debugging#/runtime/this-firefox`, press **Load Temporary Add-on** and pick `extension/manifest.json`.
 
 ## Privacy
 
