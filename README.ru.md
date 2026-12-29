@@ -14,7 +14,7 @@
 - **Копия в файл.** Сохрани папки и загрузи их на другом компьютере.
 - **Четыре языка.** Английский, польский, украинский и русский, по языку браузера.
 
-## Как установить
+## Как начать
 
 1. Открой [Chat Folders for Gemini в магазине Firefox](https://addons.mozilla.org/firefox/addon/chat-folders-for-gemini/) и нажми **Добавить в Firefox**.
 2. Обнови страницу Gemini. Над чатами появится раздел **Папки**.
@@ -33,7 +33,9 @@
 - Вместе с расширением удалятся и папки, поэтому сначала сохрани копию.
 - Чат, который ты удалил в Gemini, останется в папке, пока не уберёшь его и оттуда.
 
-## Папки пропали?
+## Если что-то не так
+
+**Папки пропали**
 
 Скорее всего, Google поменял страницу. Сами папки сохранились.
 
@@ -45,8 +47,20 @@
 
 ## Кто это сделал
 
-Я [whoismoonchek](https://github.com/whoismoonchek), графический дизайнер. Мне надоело наводить порядок переименованием чатов, и я сделал это расширение с помощью ИИ. Другой мой проект — [Design Radar](https://github.com/whoismoonchek/design-radar/blob/main/README.ru.md).
+Я [whoismoonchek](https://github.com/whoismoonchek), графический дизайнер. Мне надоело наводить порядок переименованием чатов, и я сделал это расширение с помощью ИИ.
 
 Это неофициальный проект. Google его не делал и не одобрял. Gemini — товарный знак Google LLC.
+
+## Семья Design Radar
+
+Небольшие бесплатные инструменты для дизайнеров от одного автора. Все вместе они живут в [Design Radar](https://github.com/whoismoonchek/design-radar/blob/main/README.ru.md).
+
+| | Проект | Что делает |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/whoismoonchek/design-radar/main/brand/icons/design-jobs-radar.png" width="40" alt=""> | **[Design Jobs Radar](https://github.com/whoismoonchek/design-jobs-radar/blob/main/README.ru.md)** | Telegram-бот: ищет свежие вакансии графического дизайнера в Польше и сравнивает их с твоими навыками |
+| <img src="https://raw.githubusercontent.com/whoismoonchek/design-radar/main/brand/icons/design-trends-radar.png" width="40" alt=""> | **[Design Trends Radar](https://github.com/whoismoonchek/design-trends-radar/blob/main/README.ru.md)** | Telegram-бот: собирает главное за неделю в дизайне |
+| <img src="https://raw.githubusercontent.com/whoismoonchek/design-radar/main/brand/icons/clienttime.png" width="40" alt=""> | **[ClientTime](https://github.com/whoismoonchek/clienttime/blob/main/README.ru.md)** | Программа для Windows: показывает, сколько времени у каждого клиента |
+| <img src="https://raw.githubusercontent.com/whoismoonchek/design-radar/main/brand/icons/dayflow.png" width="40" alt=""> | **[DayFlow](https://github.com/whoismoonchek/dayflow/blob/main/README.ru.md)** | Программа для Windows: спокойный календарь для дел на каждый день |
+| <img src="https://raw.githubusercontent.com/whoismoonchek/design-radar/main/brand/icons/chat-folders-for-gemini.png" width="40" alt=""> | **[Chat Folders for Gemini](https://github.com/whoismoonchek/chat-folders-for-gemini/blob/main/README.ru.md)** | Расширение для Firefox: папки для чатов Gemini |
 
 [Лицензия MIT](LICENSE)
