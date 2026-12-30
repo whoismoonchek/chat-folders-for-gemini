@@ -1,4 +1,4 @@
-![Chat Folders for Gemini](docs/images/banner.png)
+![Chat Folders for Gemini](docs/images/banner.svg)
 
 [English](README.md) | Русский
 
