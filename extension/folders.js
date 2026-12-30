@@ -308,7 +308,7 @@
 
   function chatView(chat, folder, active) {
     const prefix = folder.name.toLowerCase() + ":";
-    // В папке «App» чат «App: dayflow» показываем просто как «dayflow».
+    // В папке «App» чат «App: planner» показываем просто как «planner».
     const shown = chat.title.toLowerCase().startsWith(prefix)
       ? chat.title.slice(prefix.length).trim() || chat.title
       : chat.title;
@@ -463,7 +463,7 @@
     }, 700);
   }
 
-  /** «App: dayflow» → «App», «[Работа] план» → «Работа». */
+  /** «App: planner» → «App», «[Работа] план» → «Работа». */
   function prefixOf(title) {
     const m = /^\s*\[([^\]]{1,24})\]\s*\S/.exec(title) || /^\s*([^:[\]]{1,24}):\s+\S/.exec(title);
     return m ? m[1].trim() : null;
