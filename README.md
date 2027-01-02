@@ -1,4 +1,4 @@
-![chat-folders-for-gemini](docs/images/banner.svg)
+![chat-folders-for-gemini](docs/images/banner.webp)
 
 English | [Русский](README.ru.md)
 
